@@ -60,7 +60,7 @@
    pip install playwright
    ```
 
-3. 到本仓库 **Releases** 下载 `续火花助手.exe`，和 `spark_auto.py` 放在**同一个文件夹**里。
+3. 到本仓库 **[Releases](../../releases/latest)** 下载 `spark-assistant-v1.0.0.zip`，解压到任意目录（解压后 `续火花助手.exe` 与 `spark_auto.py` 已经在**同一个文件夹**里，别拆开）。
 4. 双击 `续火花助手.exe` → 点「扫码登录（登录后自动扫描）」→ 手机抖音扫码 → 勾选好友 → 保存 → 点「一键续火花」。
 
 > exe 只是界面外壳，真正的操作由 `spark_auto.py` + 本机 Python 完成，所以两者必须在一起。
