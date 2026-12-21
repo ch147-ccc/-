@@ -1,0 +1,30 @@
+# 登录态与浏览器 profile：绝对不能提交
+state/
+logs/
+shots/
+.tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 打包产物
+*.exe
+build/
+dist/
+*.spec
+
+# 个人配置
+targets.json
+python-path.txt
+token.txt
+
+# 运行时临时文件
+_login_tmp.py
+gui-selftest.json
+*.lock
+
+# 本机发布脚本（含本机路径，不进仓库）
+发布到GitHub.ps1

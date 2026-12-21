@@ -1,0 +1,4 @@
+{
+  "schedule": ["00:10", "09:30"],
+  "cross_midnight": true
+}
